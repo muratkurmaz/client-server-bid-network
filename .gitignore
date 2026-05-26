@@ -1,0 +1,21 @@
+# Java build outputs
+build/
+out/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Runtime files
+logs/
+*.log
+
+# IDE/editor files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db

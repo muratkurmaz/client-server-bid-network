@@ -1,0 +1,25 @@
+Terminal 1:
+
+$ make run-server
+Bid server listening on port 6001
+
+Terminal 2:
+
+$ java -cp build/classes auction.Client item laptop
+Success.
+
+$ java -cp build/classes auction.Client item phone
+Success.
+
+$ java -cp build/classes auction.Client bid laptop 120.50
+Accepted.
+
+$ java -cp build/classes auction.Client bid laptop 90
+Rejected.
+
+$ java -cp build/classes auction.Client show
+laptop               : 120.5 : 127.0.0.1
+phone                : 0.0 : <no bids>
+
+$ java -cp build/classes auction.Client quit
+Server Shutdown!
